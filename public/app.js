@@ -48,13 +48,13 @@ function setDraft(text,isExample=false) {
   draft.setSelectionRange(0,0);
   draft.scrollTop=0;
 }
-for(const [key,cfg] of Object.entries(networks)) {
+const assetBase=(document.querySelector('script[src$="app.js"]')?.getAttribute('src')||'app.js').slice(0,-6);for(const [key,cfg] of Object.entries(networks)) {
   const btn=node('button','',$('#networks'));
   btn.dataset.key=key;
   btn.title=cfg.name;
   btn.setAttribute('aria-label',cfg.name);
   const img=node('img','',btn);
-  img.src='/icons/'+key+'.svg';
+  img.src=assetBase+'icons/'+key+'.svg';
   img.alt='';
   node('span',cfg.name,btn);
   btn.onclick=()=>{
