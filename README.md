@@ -1,4 +1,4 @@
-# WillItPost — free social media engagement predictor
+# WillItPost - Free social media post engagement predictor. Paste draft, choose Threads/Facebook/X/Substack/Instagram/YouTube/Pinterest, get 0-100 engagement score, factor fixes, 3 rewrites, best time, hashtags. Free no signup. Premium $9/month.  Live: https://boosad96.github.io/willitpost/public/
 
 WillItPost is an open-source **Threads engagement checker**, **Facebook post analyzer** and **viral post predictor** for creators. Paste a draft to score the writing, get specific edits and compare three candid ways to ask readers for support. It also checks X posts, Substack Notes, Instagram captions, YouTube titles and Pinterest descriptions.
 
