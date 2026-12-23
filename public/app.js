@@ -48,7 +48,7 @@ function setDraft(text,isExample=false) {
   draft.setSelectionRange(0,0);
   draft.scrollTop=0;
 }
-const assetBase=(document.querySelector('script[src$="app.js"]')?.getAttribute('src')||'app.js').slice(0,-6);for(const [key,cfg] of Object.entries(networks)) {
+const assetBase=(document.querySelector('script[src*="app.js"]')?.getAttribute('src')||'app.js').split('app.js')[0];for(const [key,cfg] of Object.entries(networks)) {
   const btn=node('button','',$('#networks'));
   btn.dataset.key=key;
   btn.title=cfg.name;
