@@ -67,11 +67,11 @@ Each row contributes equally to the rounded arithmetic mean. Empty drafts have n
 
 The score is a writing heuristic. A score of 80 does **not** mean an 80% engagement rate or an 80% chance of going viral. The app cannot see audience size, recommendation systems, media quality or actual performance. Test suggestions against your own analytics.
 
-## Premium preview
+## Premium
 
-There is one planned subscription at **$9 USD per month**. Bulk checks, history, competitor comparison and API access are roadmap items. This static release has no billing, authentication or paid entitlements.
+Premium is **$9 USD per month**. Bulk checks, history, competitor comparison and API access are roadmap items. Checkout is hosted by Razorpay at https://rzp.io/rzp/qia3NDt . This static release has no authentication or paid entitlements.
 
-The single checkout link in `template.html` points to `/payment/`, a local placeholder that collects no data. When checkout is available, replace that href with a hosted checkout URL, update the launch text and run `python3 build.py`. Never put a payment secret in client-side code. Keep the price consistent in the template and `public/payment/index.html`.
+The single checkout link in `template.html` points to the hosted Razorpay checkout at https://rzp.io/rzp/qia3NDt , as does `public/payment/index.html`. After changing the link or launch text, run `python3 build.py`. Never put a payment secret in client-side code. Keep the price consistent in the template and `public/payment/index.html`.
 
 ## Search landing pages
 
