@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TITLE</title>
+<meta name="description" content="DESCRIPTION">
+<meta property="og:title" content="TITLE">
+<meta property="og:description" content="DESCRIPTION">
+<meta name="theme-color" content="#faf9f4">
+<link rel="icon" href="/mark.svg">
+<link rel="preload" href="/font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/engine.js"></script><script defer src="/app.js"></script>
+</head>
+<body class="VARIANT" data-start="PLATFORM">
+<header><nav class="wrap">
+<a class="brand" href="/"><img src="/mark.svg" alt="">WillItPost</a>
+<button id="library">@book-open@ Hook library</button>
+<button id="premium">@crown@ Premium</button>
+</nav></header>
+<main class="wrap">
+<section class="hero">
+<h1>HEADING</h1>
+<p>DESCRIPTION</p>
+</section>
+<noscript>Please enable JavaScript to analyze drafts locally.</noscript>
+<div class="grid">
+<section class="panel editor">
+<div class="row title"><h2>@pen-line@ Your draft</h2>
+<button id="example">@dices@ Try example</button>
+<button id="clear" aria-label="Clear draft" title="Clear draft">@trash-2@</button></div>
+<div id="networks" role="group" aria-label="Choose platform"></div>
+<div class="field">
+<textarea id="draft" aria-label="Post draft" spellcheck="true"></textarea>
+<div class="row stats">
+<button id="emoji" aria-label="Emoji check">@smile@ <span></span></button>
+<button id="lines" aria-label="Line break check">@corner-down-left@ <span></span></button>
+<span id="count"></span></div></div>
+<button hidden id="undo">Undo draft change</button><div id="check" hidden></div>
+<button id="analyze" class="primary">@sparkles@ Analyze post</button>
+<small>@lock-keyhole@ Your draft stays in your browser</small>
+</section>
+<section class="panel report" id="report" tabindex="-1">
+<div class="overview"><div id="ring"><div><strong id="score">–</strong><span>/ 100</span></div></div>
+<div><h2>Engagement score <button id="info" aria-label="How scoring works">@info@</button></h2>
+<div id="rating"></div>
+<p id="summary"></p></div></div>
+<div class="row subtitle"><h3>Score breakdown</h3><button id="all">Show fixes @chevron-down@</button></div>
+<div id="factors"></div>
+<template id="factor"><details><summary><span></span><div class="track"><div></div></div><b></b>@chevron-down@</summary><p></p></details></template>
+<div hidden id="symbols">@magnet@ @hash@ @heart@ @megaphone@ @ruler@ @glasses@ @circle-help@</div>
+</section>
+</div>
+<section class="panel insights">
+<div class="tabs">
+<button data-panel="rewrites" aria-pressed="true">@wand-sparkles@ Rewrites <em>3</em></button>
+<button data-panel="timing">@clock@ Best time</button>
+<button data-panel="tags">@hash@ Hashtags &amp; keywords</button>
+</div>
+<div id="rewrites"></div>
+<div id="timing" hidden></div>
+<div id="tags" hidden></div>
+<template id="snippet"><article><div class="row"><h3></h3><button class="copy">@copy@ Copy</button></div><p></p><button class="use">Use draft @arrow-up-right@</button></article></template>
+</section>
+<footer><div class="row"><b>WillItPost</b> Free &amp; open source · MIT</div><div>LINKS</div></footer>
+</main>
+<dialog id="modal" aria-labelledby="heading">
+<div class="row title"><h2 id="heading"></h2><button id="close" aria-label="Close">@x@</button></div>
+<section id="hooks"></section>
+<section id="plan">
+<p>Coming soon</p><strong>$9 USD</strong> / month
+<ul><li>Bulk checks for batches of drafts</li><li>Post history and score tracking</li><li>Side-by-side competitor comparison</li><li>API access for your tools</li></ul>
+<a class="primary" href="/payment/">Payment page @arrow-right@</a>
+<p>Preview only. Billing and Premium features are inactive.</p>
+</section>
+<section id="about"><p>WillItPost averages seven English writing checks, each worth 100 points. Expand each row for an edit to try.</p>
+<p>The score is a rule-based estimate of draft quality. It cannot predict actual engagement rates or guarantee reach. For YouTube, leaving the direct ask out of the title earns full credit.</p>
+<p>Counts use visible characters. Platform rules for links, emoji and weighted characters may differ. No draft is uploaded or saved by this app.</p></section>
+</dialog>
+<div id="toast" role="status"></div>
+</body></html>
