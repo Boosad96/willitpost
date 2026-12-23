@@ -64,9 +64,9 @@ with sync_playwright() as w:
     page.click('#info')
     page.click('#close')
     page.click('#premium')
-    page.click('#plan a')
-    assert page.url==url+'/payment/'
-    page.click('a')
+    assert page.get_attribute('#plan a','href')=='https://rzp.io/rzp/qia3NDt'
+    page.click('#close')
+    assert page.url.rstrip('/')==url
     links=page.locator('footer a').evaluate_all('links=>links.map(a=>a.href)')
     assert len(links)==9
     titles=set()
